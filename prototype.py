@@ -3,7 +3,7 @@ import time
 import google.generativeai as genai
 
 # Replace with your API key
-API_KEY = "AIzaSyCMSSf0wDGW6zsCoK6yPnYXMZeX9lEZOXM"
+API_KEY = "XXXXXXXXXXXXXXXXXXXX"
 MODEL = "gemini-2.5-pro"
 
 # Configure Gemini
@@ -60,4 +60,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 # gycb bxti flbd hibx
