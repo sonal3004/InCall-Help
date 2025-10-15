@@ -5,11 +5,11 @@ import smtplib
 from email.message import EmailMessage
 
 # ---------------------- CONFIG ----------------------
-API_KEY = "AIzaSyCMSSf0wDGW6zsCoK6yPnYXMZeX9lEZOXM"
+API_KEY = "xxxxxxxx"
 MODEL = "gemini-2.5-pro"
-DOCTOR_EMAIL = "sonaldhanjal416@gmail.com"  # doctor’s email
-SENDER_EMAIL = "sonarsh304@gmail.com"  # your gmail (patient’s system email)
-SENDER_PASS = "gycb bxti flbd hibx"     # app password, not normal password!
+DOCTOR_EMAIL = "xxxxxx.com"  # doctor’s email
+SENDER_EMAIL = "xxxxxxxxxxxxxx"  # your gmail (patient’s system email)
+SENDER_PASS = "xxxxxxxxxxxxxxxxxx"     # app password, not normal password!
 
 # ---------------------- GEMINI SETUP ----------------------
 genai.configure(api_key=API_KEY)
@@ -102,3 +102,4 @@ def main():
 # ---------------------- RUN ----------------------
 if __name__ == "__main__":
     main()
+
